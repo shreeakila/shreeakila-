@@ -1,0 +1,23 @@
+<html>
+<head>
+<title>Execption</title>
+</head>
+<body>
+<h1>JavaScript Exception Handling</h1>
+<h2>Reference Error</h2>
+<p>In JavaScript, error and exception handling allows you to manage unexpected issues that occur during the execution of your code. By using tools like try, catch, throw, and finally, you can handle errors easily and prevent the program from crashing. This enables you to provide meaningful error messages, debug your code efficiently, and maintain smooth execution.<br>In JavaScript, an error is a problem that prevents the code from running as expected. Errors can occur during development or while the application is running, causing the program to stop executing properly. There are different types of errors in JavaScript<br><b>Exception handling</b> in JavaScript refers to the process of dealing with errors (exceptions) that occur during the execution of a program. JavaScript provides some mechanisms to catch, handle, and recover from error instead of letting the error stop the program. The most common approach is using try...catch blocks.
+</p>
+<p id="demo"></p>
+<script>
+let x=10;
+try
+{
+x=y+1;}
+catch(err)
+{
+let text=err.name+"<br>+err.message;
+document.getElementById("demo").innerHTML=text;
+}
+</script>
+</body>
+</html>
